@@ -1,4 +1,4 @@
-cat > README.md <<'EOF'
+
 # Laporan Praktikum Modul 5 (Pertemuan 11): Lab 6 Infrastructure as Code
 
 ## 1. IDENTITAS PRAKTIKAN & ARSITEKTUR IaC
