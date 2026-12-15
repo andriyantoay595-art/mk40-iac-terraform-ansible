@@ -73,4 +73,4 @@ SC-06: latihan mandiri, API kustom dan SSH hardening
 | IAC-04 | Konfigurasi user non-root, Docker Engine, dan UFW | sc04-tahap4-verify-server-nonroot.png | devops_ops dalam grup docker, UFW aktif port 22 dan 8080 | PASS |
 | IAC-05 | Uji siklus terraform destroy dan re-provisioning | sc05-tahap5-destroy-reprovision.png | Infrastruktur bersih saat destroy dan terbangun identik saat apply (2 menit 31 detik) | PASS |
 | IAC-06 | Studi kasus mandiri: custom API dan SSH hardening handler | sc06-tahap6-mandiri-ssh-hardening.png | PermitRootLogin no, PasswordAuthentication no, endpoint /api/incidents merespons 200, changed=0 | PASS |
-EOF
+
