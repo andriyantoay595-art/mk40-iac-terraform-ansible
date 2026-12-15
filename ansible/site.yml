@@ -1,0 +1,14 @@
+---
+- name: Konfigurasi server target secara deklaratif dan idempoten
+  hosts: target_servers
+  become: true
+  gather_facts: false
+  pre_tasks:
+    - name: Menunggu SSH siap
+      ansible.builtin.wait_for_connection:
+        timeout: 300
+
+    - name: Mengumpulkan fakta server
+      ansible.builtin.setup:
+  roles:
+    - docker_server

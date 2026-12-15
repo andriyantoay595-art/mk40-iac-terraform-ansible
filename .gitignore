@@ -1,0 +1,10 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+.ansible/
+*.retry
+*.pem
+mk40_iac_key*
+ansible/inventory.ini
